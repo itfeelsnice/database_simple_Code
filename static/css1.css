@@ -1,0 +1,54 @@
+
+body{
+    background-image: linear-gradient(to top, black, gray, white);
+    background-position: center;
+    background-repeat: none;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+#div1{
+    position: relative;
+    width: 30vmax;
+    height: 10vmax;
+    background-color: rgb(175, 175, 175);
+    box-shadow: 5px 5px 30px gray;
+    border-radius: 100px;
+    top: 15vmax;
+    left: 35%;
+}
+
+#inp1{
+    position: absolute;
+    top: 30%;
+    left: 32%;
+    width: 12vmax;
+    height: 2vmax;
+    font-size: 24px;
+    
+}
+#inp1::placeholder{
+    color: gray;
+    font-size: 18px;
+}
+
+#btn1{
+    position: absolute;
+    top : 70%;
+    width: 8vmax;
+    height: 1.5vmax;
+    border-radius: 30px;
+    left: 38%;
+}
+
+#a1{
+    position: relative;
+    top: 40vmax;
+    left: 38vmax;
+}
+
+
+
+
+
+
